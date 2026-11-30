@@ -3,6 +3,3 @@ description: A project blog about technology and fashion preferences.
 theme: minima
 header_pages:
   - index.md
-  - article-1.md
-  - article-2.md
-  - article-3.md
