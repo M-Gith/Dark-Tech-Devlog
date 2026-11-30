@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Sprint 3 - A mirror, Firebase and an exhibition floor"
+---
+
 A mirror, Firebase and an exhibition floor.
 
 Soon we will have to step onto the exhibition floor and present our provocative mirror to the exhibition crowd. Before we do this, however, we wanted to sharpen our priorities as a team regarding the project and what needs to be done at the moment, so we know what to focus on in the next sprint.
